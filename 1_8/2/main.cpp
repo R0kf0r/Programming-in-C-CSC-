@@ -1,0 +1,1 @@
+#define MAX(a, b, c) {int a_ = (a); int b_ = (b); int c_ = (((a_)>(b_))?(a_):(b_)); c = c_;} 
